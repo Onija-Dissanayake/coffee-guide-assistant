@@ -1,9 +1,5 @@
 # --- Imports and environment ---
-from dotenv import load_dotenv
 from pydantic import BaseModel
-
-load_dotenv()
-
 from langchain.agents import create_agent
 from langchain.chat_models import init_chat_model
 from langchain_core.vectorstores import InMemoryVectorStore
